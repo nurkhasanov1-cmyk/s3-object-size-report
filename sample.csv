@@ -1,0 +1,4 @@
+name;folder;size_gb
+database_backup_2026-04-15.bak.xz;backups/ms_sql;25,82
+database_backup_2026-04-14.bak.xz;backups/ms_sql;25,71
+archive_2026-04-01.tar.gz;archives/monthly;8,40
